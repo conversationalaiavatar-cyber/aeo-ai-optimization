@@ -1,0 +1,18 @@
+{
+  "name": "aeo-ai-optimization-platform",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --parallel --filter @aeo/web --filter @aeo/api dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "db:seed": "pnpm --filter @aeo/api db:seed"
+  }
+}
+
